@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Student Registration</string>
+
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_roll">Enter Roll Number</string>
+    <string name="enter_course">Enter Course</string>
+
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+
+    <string name="hostel_on">Hostel Required</string>
+    <string name="hostel_off">No Hostel</string>
+
+    <string name="agree_terms">I agree to Terms &amp; Conditions</string>
+
+    <string name="register">Register</string>
+</resources>
